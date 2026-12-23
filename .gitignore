@@ -1,2 +1,25 @@
+# Environment & secrets
 .env
+.env.*
+!.env.example
+
+# Runtime data
 storage/
+*.log
+
+# Docker
+docker/data/
+docker-compose.override.yml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# Dependencies (jaga-jaga kalau nanti ditambah composer/npm)
+vendor/
+node_modules/
